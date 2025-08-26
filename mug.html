@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>What Kind of Mug Are You?</title>
+  <style>
+    body {
+      font-family: 'Helvetica Neue', sans-serif;
+      background: #fefefe;
+      color: #333;
+      padding: 2rem;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #444;
+    }
+
+    .question {
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #eee;
+    }
+
+    .question h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      padding-left: 0.5rem;
+      cursor: pointer;
+    }
+
+    input[type="radio"] {
+      margin-right: 0.5rem;
+    }
+
+    button {
+      display: block;
+      margin-top: 2rem;
+      padding: 0.75rem 1.5rem;
+      background: #ffcf66;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    #result {
+      margin-top: 2rem;
+      padding: 1rem;
+      background: #fff3cc;
+      border: 2px solid #ffcf66;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h1>☕ What Kind of Mug Are You?</h1>
+
+  <form id="quizForm">
+    <div class="question">
+      <h3>1. Your perfect morning includes:</h3>
+      <label><input type="radio" name="q1" value="sleepy"> Hitting snooze and hugging a blanket</label>
+      <label><input type="radio" name="q1" value="hugger"> A big warm hug and something sweet</label>
+      <label><input type="radio" name="q1" value="cool"> Cool breeze, no rush, just peace</label>
+      <label><input type="radio" name="q1" value="giggle"> Laughing at something silly while snacking</label>
+      <label><input type="radio" name="q1" value="sunshine"> Sunshine pouring in and feeling great</label>
+      <label><input type="radio" name="q1" value="party"> Music on loud and maybe a confetti cannon</label>
+    </div>
+
+    <div class="question">
+      <h3>2. Pick a comfort item:</h3>
+      <label><input type="radio" name="q2" value="sleepy"> Weighted blanket</label>
+      <label><input type="radio" name="q2" value="hugger"> A teddy or fluffy robe</label>
+      <label><input type="radio" name="q2" value="cool"> Your favorite playlist and no plans</label>
+      <label><input type="radio" name="q2" value="giggle"> A plate of cookies</label>
+      <label><input type="radio" name="q2" value="sunshine"> A window full of sunlight</label>
+      <label><input type="radio" name="q2" value="party"> A disco light</label>
+    </div>
+
+    <div class="question">
+      <h3>3. How do you usually recharge?</h3>
+      <label><input type="radio" name="q3" value="sleepy"> A long nap</label>
+      <label><input type="radio" name="q3" value="hugger"> Quality time and hugs</label>
+      <label><input type="radio" name="q3" value="cool"> Alone time in a quiet space</label>
+      <label><input type="radio" name="q3" value="giggle"> Snacks and laughter</label>
+      <label><input type="radio" name="q3" value="sunshine"> Getting outside and moving</label>
+      <label><input type="radio" name="q3" value="party"> Dancing, talking, and being silly</label>
+    </div>
+
+    <div class="question">
+      <h3>4. Your drink of choice sounds like:</h3>
+      <label><input type="radio" name="q4" value="sleepy"> Hot cocoa before sunrise</label>
+      <label><input type="radio" name="q4" value="hugger"> Milky chai with marshmallows</label>
+      <label><input type="radio" name="q4" value="cool"> Iced herbal tea with lemon</label>
+      <label><input type="radio" name="q4" value="giggle"> Stealthy sips of something sweet</label>
+      <label><input type="radio" name="q4" value="sunshine"> Sunny orange juice or mint tea</label>
+      <label><input type="radio" name="q4" value="party"> Sparkling soda with a twist</label>
+    </div>
+
+    <div class="question">
+      <h3>5. How do you show up in a group?</h3>
+      <label><input type="radio" name="q5" value="sleepy"> Quiet but present</label>
+      <label><input type="radio" name="q5" value="hugger"> Warm and supportive</label>
+      <label><input type="radio" name="q5" value="cool"> Calm and observing</label>
+      <label><input type="radio" name="q5" value="giggle"> Silly and snacky</label>
+      <label><input type="radio" name="q5" value="sunshine"> Encouraging and bright</label>
+      <label><input type="radio" name="q5" value="party"> Loud, laughing, and high energy</label>
+    </div>
+
+    <div class="question">
+      <h3>6. What’s your ideal weekend vibe?</h3>
+      <label><input type="radio" name="q6" value="sleepy"> Sleeping in, no alarms</label>
+      <label><input type="radio" name="q6" value="hugger"> Cozy hangouts with friends or pets</label>
+      <label><input type="radio" name="q6" value="cool"> No plans, just vibes</label>
+      <label><input type="radio" name="q6" value="giggle"> Baking something and stealing the first bite</label>
+      <label><input type="radio" name="q6" value="sunshine"> Farmers market and playlists</label>
+      <label><input type="radio" name="q6" value="party"> Brunch party with music</label>
+    </div>
+
+    <div class="question">
+      <h3>7. If someone surprised you with a gift, you'd hope it’s:</h3>
+      <label><input type="radio" name="q7" value="sleepy"> Soft socks or a pillow</label>
+      <label><input type="radio" name="q7" value="hugger"> A heartfelt letter or plush toy</label>
+      <label><input type="radio" name="q7" value="cool"> A cool bottle or plant</label>
+      <label><input type="radio" name="q7" value="giggle"> A snack box</label>
+      <label><input type="radio" name="q7" value="sunshine"> A sunny day trip voucher</label>
+      <label><input type="radio" name="q7" value="party"> Glitter pens and a speaker</label>
+    </div>
+
+    <button type="button" onclick="calculateResult()">Show My Mug!</button>
+  </form>
+
+  <div id="result"></div>
+
+  <script>
+    function calculateResult() {
+      const form = document.getElementById('quizForm');
+      const answers = new FormData(form);
+      const scores = {
+        sleepy: 0,
+        hugger: 0,
+        cool: 0,
+        giggle: 0,
+        sunshine: 0,
+        party: 0
+      };
+
+      for (let [q, answer] of answers.entries()) {
+        scores[answer]++;
+      }
+
+      const top = Object.entries(scores).sort((a, b) => b[1] - a[1])[0][0];
+      const resultDiv = document.getElementById('result');
+
+      const results = {
+        sleepy: "🟢 <strong>The Sleepy Sipper</strong><br>Always yawning, blanket-loving, cocoa-sipping comfort-in-a-cup.<br><em>“Perfect company for lazy mornings.”</em>",
+        hugger: "🌸 <strong>The Hugger</strong><br>Warm, cuddly, always ready to cheer you up. Loves marshmallows and hugs.<br><em>“Softness in a sip.”</em>",
+        cool: "🔵 <strong>The Cool Cucumber</strong><br>Chill vibes in every sip. Nothing fazes you.<br><em>“Unbothered and stylish.”</em>",
+        giggle: "🟣 <strong>The Giggle Monster</strong><br>Mischief, cookies, and unstoppable giggles.<br><em>“Careful… it might steal your snacks.”</em>",
+        sunshine: "🟡 <strong>The Sunshine Buddy</strong><br>Optimistic, cheerful, a true morning person.<br><em>“Brighten every sip.”</em>",
+        party: "🧡 <strong>The Party Animal</strong><br>Loud, fun, and full of fizz.<br><em>“Your cup of fun.”</em>"
+      };
+
+      resultDiv.innerHTML = results[top];
+    }
+  </script>
+</body>
+</html>
